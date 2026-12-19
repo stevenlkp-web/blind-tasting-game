@@ -1,0 +1,13 @@
+{
+  "description": "Multiplayer blind tasting game \u2014 host a lobby, friends join from their phones, register wines secretly, guess grape/country/region/sub-region/vintage, reveal and score. No accounts needed.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "server.js",
+  "name": "blind-tasting-app-single",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "3.1.0"
+}
